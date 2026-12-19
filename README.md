@@ -40,13 +40,16 @@ A simple HTML and CSS project focused on page structure, styling, and layout.
 - Image processing with OpenCV and numerical computing with NumPy
 - Cloud and serverless concepts with Azure
 
-## A bit more about my learning
+## GitHub Statistics
 
-I like learning by doing: following a concept, trying it out, debugging the confusing parts, and then using it in a project. I'm currently growing my skills across software development and computer engineering.
+<p align="center">
+  <img src="https://github-readme-stats.vercel.app/api?username=prathmesh-pm7&show_icons=true&theme=github_dark&hide_border=true&rank_icon=github" height="165" alt="GitHub statistics" />
+  <img src="https://github-readme-stats.vercel.app/api/top-langs/?username=prathmesh-pm7&layout=donut&theme=github_dark&hide_border=true" height="165" alt="Most used programming languages chart" />
+</p>
 
 ## Find me around the web
 
-- [GitHub repositories](https://github.com/prathmesh-pm7?tab=repositories)
+[GitHub repositories](https://github.com/prathmesh-pm7?tab=repositories)
 
 ---
 
