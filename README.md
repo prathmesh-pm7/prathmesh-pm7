@@ -1,72 +1,53 @@
-# Prathmesh Masurkar
+# Hey, I'm Prathmesh! 👋
 
-**Diploma in Computer Engineering | Aspiring Software Developer**
+I'm a Computer Engineering student who enjoys figuring out how things work by building them. I spend a lot of time experimenting with code, trying new tools, breaking things, fixing them, and learning something along the way.
 
-Computer Engineering diploma student currently in Semester 4, interested in software development and building practical applications. I strengthen my skills through hands-on projects involving frontend development, backend development, APIs, databases, and programming.
+- 🎓 Studying Diploma in Computer Engineering — currently in Semester 4
+- 📍 Maharashtra, India
+- 💻 Interested in web development, backend systems, cloud technologies, and computer vision
+- 🚀 I learn best by building projects and understanding how they work under the hood
 
-## About Me
+## 🧰 Things I work with
 
-- Pursuing a Diploma in Computer Engineering at Vidyavardhini's Bhausaheb Vartak Polytechnic.
-- Expected graduation: 2028.
-- Interested in full-stack development, backend engineering, and computer vision.
-- Building practical projects and improving my understanding of software development.
+**Languages**  
+C · C++ · Java · Python · JavaScript · SQL
 
-## Technical Skills
+**Web development**  
+HTML · CSS · React · Vite · Node.js · Express.js · Django
 
-**Programming Languages**
-- C, C++, Java, Python, JavaScript
+**Libraries and databases**  
+NumPy · OpenCV · SQLite
 
-**Frontend Development**
-- HTML5, CSS3, React.js, Vite
+**Tools and platforms**  
+Git · GitHub · VS Code · PowerShell · Microsoft Azure · Azure Functions
 
-**Backend Development**
-- Node.js, Express.js, Django, REST APIs
+## 🔨 What I'm building
 
-**Libraries**
-- NumPy, OpenCV
-
-**Databases**
-- SQL, SQLite
-
-**Cloud Technologies**
-- Microsoft Azure, Azure Functions
-
-**Tools**
-- Git, GitHub, Visual Studio Code, PowerShell
-
-**Concepts**
-- Full-stack development, frontend and backend integration, authentication, session management, API integration, JSON, image processing
-
-## Projects
-
-### Full-Stack Task Manager
-**React.js, Vite, Node.js, Express.js, SQLite**
-
-A task management application currently in development.
-
-- Built a React-based dashboard with task status categories, task counts, and task creation.
-- Implemented user registration with input validation, duplicate-account checks, and bcrypt password hashing.
-- Connected frontend and backend functionality through REST API requests.
+### Task Manager
+A full-stack task management app built with React, Vite, Node.js, Express, and SQLite. It has a dashboard for organizing tasks, and I'm continuing to improve its features and interface.
 
 ### Rock Paper Scissors
-**HTML, CSS, JavaScript**
-
-A browser-based game featuring JavaScript game logic and interactive user controls.
+A small browser game made with HTML, CSS, and JavaScript. A fun way to practise JavaScript logic and user interaction.
 
 ### Profile Card
-**HTML, CSS**
+A simple HTML and CSS project focused on page structure, styling, and layout.
 
-A personal profile card webpage created to practise HTML structure, CSS styling, and layout.
+## 🧪 Things I'm exploring
 
-## Certifications
+- Building frontend and backend features that work together
+- REST APIs, JSON, and database integration
+- Authentication and secure password handling
+- Image processing with OpenCV and numerical computing with NumPy
+- Cloud and serverless concepts with Azure
 
-- Cloud Computing — Techfest, IIT Bombay
-- Python Programming — Tutedude
+## 📚 A bit more about my learning
 
-## Areas of Interest
+I like learning by doing: following a concept, trying it out, debugging the confusing parts, and then using it in a project. I'm currently growing my skills across software development and computer engineering.
 
-Software Engineering, Full-Stack Development, Backend Development, Computer Vision, Artificial Intelligence, Machine Learning, and Database Management Systems.
+## 🌐 Find me around the web
 
-## Connect
+- [GitHub repositories](https://github.com/prathmesh-pm7?tab=repositories)
 
-- **GitHub:** [prathmesh-pm7](https://github.com/prathmesh-pm7)
+---
+
+*Still learning, still building, and always curious about what I can make next.*
