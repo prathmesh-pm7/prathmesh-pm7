@@ -1,56 +1,74 @@
-# Hey, I'm Prathmesh!
+<div align="center">
 
-I'm a Computer Engineering student who enjoys figuring out how things work by building them. I spend a lot of time experimenting with code, trying new tools, breaking things, fixing them, and learning something along the way.
+# Prathmesh Masurkar
 
-- Studying Diploma in Computer Engineering — currently in Semester 4
-- Based in Maharashtra, India
-- Interested in web development, backend systems, cloud technologies, and computer vision
-- I learn best by building projects and understanding how they work under the hood
+### Computer Engineering student · Developer in progress · Professional bug negotiator
 
-## Things I work with
+I build things, break things, debug things, and occasionally make them work on the first try.
 
-**Languages**  
-C · C++ · Java · Python · JavaScript · SQL
+[Explore my repositories](https://github.com/prathmesh-pm7?tab=repositories)
 
-**Web development**  
-HTML · CSS · React · Vite · Node.js · Express.js · Django
+</div>
 
-**Libraries and databases**  
-NumPy · OpenCV · SQLite
+---
 
-**Tools and platforms**  
-Git · GitHub · VS Code · PowerShell · Microsoft Azure · Azure Functions
+## The human behind the code
 
-## What I'm building
+- Currently surviving **Semester 4** of Diploma in Computer Engineering.
+- Based in **Maharashtra, India**.
+- Usually found experimenting with code, exploring new tools, or wondering why something worked five minutes ago.
+- Interested in **web development, backend systems, cloud technologies, and computer vision**.
+- Big fan of learning by building. Tutorials are great; making the thing actually work is better.
+
+## My current toolbox
+
+| Area | Tools and technologies |
+|---|---|
+| Languages | C, C++, Java, Python, JavaScript, SQL |
+| Web | HTML, CSS, React, Vite, Node.js, Express.js, Django |
+| Libraries | NumPy, OpenCV |
+| Databases | SQLite |
+| Tools & platforms | Git, GitHub, VS Code, PowerShell, Microsoft Azure, Azure Functions |
+
+## Projects on my workbench
 
 ### Task Manager
-A full-stack task management app built with React, Vite, Node.js, Express, and SQLite. It has a dashboard for organizing tasks, and I'm continuing to improve its features and interface.
+A full-stack task management app built with React, Vite, Node.js, Express, and SQLite. It includes a dashboard for organizing tasks, and I'm still improving the experience and adding features.
 
 ### Rock Paper Scissors
-A small browser game made with HTML, CSS, and JavaScript. A fun way to practise JavaScript logic and user interaction.
+A browser game built with HTML, CSS, and JavaScript. Simple rules, surprisingly satisfying logic.
 
 ### Profile Card
-A simple HTML and CSS project focused on page structure, styling, and layout.
+A small HTML and CSS project for practising layouts, styling, and the art of making a page look good.
 
-## Things I'm exploring
+## Currently poking around
 
-- Building frontend and backend features that work together
+- Making frontend and backend features communicate properly
 - REST APIs, JSON, and database integration
 - Authentication and secure password handling
 - Image processing with OpenCV and numerical computing with NumPy
 - Cloud and serverless concepts with Azure
 
-## GitHub Statistics
+## The GitHub corner
 
-<p align="center">
-  <img src="https://github-readme-stats.vercel.app/api?username=prathmesh-pm7&show_icons=true&theme=github_dark&hide_border=true&rank_icon=github" height="165" alt="GitHub statistics" />
-  <img src="https://github-readme-stats.vercel.app/api/top-langs/?username=prathmesh-pm7&layout=donut&theme=github_dark&hide_border=true" height="165" alt="Most used programming languages chart" />
-</p>
+<div align="center">
 
-## Find me around the web
+<img height="165" src="https://github-readme-stats.vercel.app/api?username=prathmesh-pm7&show_icons=true&theme=tokyonight&hide_border=true&rank_icon=github" alt="GitHub statistics" />
+<img height="165" src="https://github-readme-stats.vercel.app/api/top-langs/?username=prathmesh-pm7&layout=donut&theme=tokyonight&hide_border=true" alt="Most used languages donut chart" />
 
-[GitHub repositories](https://github.com/prathmesh-pm7?tab=repositories)
+<img width="70%" src="https://github-readme-streak-stats.herokuapp.com/?user=prathmesh-pm7&theme=tokyonight&hide_border=true" alt="GitHub contribution streak" />
+
+</div>
+
+## Where to find me
+
+- [GitHub profile](https://github.com/prathmesh-pm7)
+- [Browse my repositories](https://github.com/prathmesh-pm7?tab=repositories)
 
 ---
 
-*Still learning, still building, and always curious about what I can make next.*
+<div align="center">
+
+**Still learning. Still building. Still occasionally Googling the error message.**
+
+</div>
