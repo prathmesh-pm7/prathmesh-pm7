@@ -75,9 +75,11 @@ A small **HTML and CSS** project for practising layouts, styling, and the art of
 
 ## The GitHub corner
 
-A few live snapshots of what is happening on my GitHub profile. The language chart is a rough view of repository code, not a measure of skill.
+This dashboard is generated automatically with **GitHub Actions**. It refreshes every six hours and can also be run manually. Language counts are based on each repository's primary language, so treat them as a fun snapshot rather than exact code statistics.
 
 <div align="center">
+
+<img src="assets/profile-dashboard.svg" alt="Automatically updated GitHub profile dashboard" width="100%" />
 
 <img height="165" src="https://github-readme-stats.vercel.app/api?username=prathmesh-pm7&show_icons=true&theme=tokyonight&hide_border=true&rank_icon=github" alt="GitHub statistics" />
 <img height="165" src="https://github-readme-stats.vercel.app/api/top-langs/?username=prathmesh-pm7&layout=donut&theme=tokyonight&hide_border=true" alt="Most used languages donut chart" />
@@ -90,6 +92,7 @@ A few live snapshots of what is happening on my GitHub profile. The language cha
 
 - [GitHub profile](https://github.com/prathmesh-pm7)
 - [Browse my repositories](https://github.com/prathmesh-pm7?tab=repositories)
+- [See dashboard automation](https://github.com/prathmesh-pm7/prathmesh-pm7/actions/workflows/update-profile.yml)
 
 ---
 
