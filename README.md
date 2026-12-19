@@ -6,7 +6,7 @@
 
 I build things, break things, debug things, and occasionally make them work on the first try.
 
-[Explore my repositories](https://github.com/prathmesh-pm7?tab=repositories)
+[Explore my repositories](https://github.com/prathmesh-pm7?tab=repositories) · [Jump to projects](#projects-on-my-workbench) · [See the GitHub stats](#the-github-corner)
 
 </div>
 
@@ -20,7 +20,12 @@ I build things, break things, debug things, and occasionally make them work on t
 - Interested in **web development, backend systems, cloud technologies, and computer vision**.
 - Big fan of learning by building. Tutorials are great; making the thing actually work is better.
 
-## My current toolbox
+## Pick a rabbit hole
+
+Want the short version? Open a section below.
+
+<details>
+<summary><strong>What I work with</strong> — languages, frameworks, tools</summary>
 
 | Area | Tools and technologies |
 |---|---|
@@ -30,18 +35,10 @@ I build things, break things, debug things, and occasionally make them work on t
 | Databases | SQLite |
 | Tools & platforms | Git, GitHub, VS Code, PowerShell, Microsoft Azure, Azure Functions |
 
-## Projects on my workbench
+</details>
 
-### Task Manager
-A full-stack task management app built with React, Vite, Node.js, Express, and SQLite. It includes a dashboard for organizing tasks, and I'm still improving the experience and adding features.
-
-### Rock Paper Scissors
-A browser game built with HTML, CSS, and JavaScript. Simple rules, surprisingly satisfying logic.
-
-### Profile Card
-A small HTML and CSS project for practising layouts, styling, and the art of making a page look good.
-
-## Currently poking around
+<details>
+<summary><strong>What I'm learning right now</strong> — current experiments</summary>
 
 - Making frontend and backend features communicate properly
 - REST APIs, JSON, and database integration
@@ -49,7 +46,36 @@ A small HTML and CSS project for practising layouts, styling, and the art of mak
 - Image processing with OpenCV and numerical computing with NumPy
 - Cloud and serverless concepts with Azure
 
+</details>
+
+## Projects on my workbench
+
+<details open>
+<summary><strong>Task Manager</strong> — full-stack project in progress</summary>
+
+Built with **React, Vite, Node.js, Express, and SQLite**. It includes a dashboard for organizing tasks, and I'm still improving the experience and adding features.
+
+[Explore my repositories](https://github.com/prathmesh-pm7?tab=repositories)
+
+</details>
+
+<details>
+<summary><strong>Rock Paper Scissors</strong> — a small browser game</summary>
+
+Built with **HTML, CSS, and JavaScript**. Simple rules, surprisingly satisfying logic.
+
+</details>
+
+<details>
+<summary><strong>Profile Card</strong> — frontend practice</summary>
+
+A small **HTML and CSS** project for practising layouts, styling, and the art of making a page look good.
+
+</details>
+
 ## The GitHub corner
+
+A few live snapshots of what is happening on my GitHub profile. The language chart is a rough view of repository code, not a measure of skill.
 
 <div align="center">
 
