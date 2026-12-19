@@ -1,0 +1,8 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1000" height="240" viewBox="0 0 1000 240">
+  <rect width="1000" height="240" rx="22" fill="#0d1117"/>
+  <rect x="1" y="1" width="998" height="238" rx="21" fill="none" stroke="#30363d"/>
+  <text x="38" y="70" fill="#f0f6fc" font-family="Segoe UI, Arial, sans-serif" font-size="26" font-weight="700">Your GitHub dashboard is warming up</text>
+  <text x="38" y="112" fill="#c9d1d9" font-family="Segoe UI, Arial, sans-serif" font-size="16">The first GitHub Actions run will replace this card with live profile stats,</text>
+  <text x="38" y="140" fill="#c9d1d9" font-family="Segoe UI, Arial, sans-serif" font-size="16">a language chart, and recent public activity.</text>
+  <text x="38" y="194" fill="#58a6ff" font-family="Segoe UI, Arial, sans-serif" font-size="14">Open the Actions tab → Update profile dashboard → Run workflow</text>
+</svg>
