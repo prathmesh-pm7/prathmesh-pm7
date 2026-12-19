@@ -1,64 +1,72 @@
 # Prathmesh Masurkar
 
-**Computer Engineering Student | Aspiring Software Developer**
+**Diploma in Computer Engineering | Aspiring Software Developer**
 
-I am a Computer Engineering diploma student interested in software development, problem-solving, and building practical applications. I am continuously improving my programming skills through hands-on projects and consistent learning.
+Computer Engineering diploma student currently in Semester 4, interested in software development and building practical applications. I strengthen my skills through hands-on projects involving frontend development, backend development, APIs, databases, and programming.
 
 ## About Me
 
-- Studying Computer Engineering.
-- Learning C++, Python, JavaScript, and web development.
-- Building a foundation in object-oriented programming and data structures.
-- Exploring APIs, databases, and backend development.
-- Focused on writing clean code and developing useful software.
+- Pursuing a Diploma in Computer Engineering at Vidyavardhini's Bhausaheb Vartak Polytechnic.
+- Expected graduation: 2028.
+- Interested in full-stack development, backend engineering, and computer vision.
+- Building practical projects and improving my understanding of software development.
 
 ## Technical Skills
 
 **Programming Languages**
-- C++
-- Python
-- JavaScript
+- C, C++, Java, Python, JavaScript
 
-**Web Technologies**
-- HTML5
-- CSS3
+**Frontend Development**
+- HTML5, CSS3, React.js, Vite
+
+**Backend Development**
+- Node.js, Express.js, Django, REST APIs
+
+**Libraries**
+- NumPy, OpenCV
+
+**Databases**
+- SQL, SQLite
+
+**Cloud Technologies**
+- Microsoft Azure, Azure Functions
 
 **Tools**
-- Git
-- GitHub
-- Visual Studio Code
+- Git, GitHub, Visual Studio Code, PowerShell
+
+**Concepts**
+- Full-stack development, frontend and backend integration, authentication, session management, API integration, JSON, image processing
 
 ## Projects
 
-### Library Manager
-A C++ project focused on library management, data organization, and object-oriented programming concepts.
+### Full-Stack Task Manager
+**React.js, Vite, Node.js, Express.js, SQLite**
 
-### School Management System
-A C++ project exploring student record management and core programming concepts.
+A task management application currently in development.
 
-### Web Development Projects
-Projects built with HTML, CSS, and JavaScript to practise frontend development and interactive user interfaces.
+- Built a React-based dashboard with task status categories, task counts, and task creation.
+- Implemented user registration with input validation, duplicate-account checks, and bcrypt password hashing.
+- Connected frontend and backend functionality through REST API requests.
 
-Explore my [GitHub repositories](https://github.com/prathmesh-pm7?tab=repositories).
+### Rock Paper Scissors
+**HTML, CSS, JavaScript**
 
-## Currently Learning
+A browser-based game featuring JavaScript game logic and interactive user controls.
 
-- Object-oriented programming with C++
-- Data structures and algorithms
-- Problem-solving and clean code practices
-- API integration and database fundamentals
-- Backend development
+### Profile Card
+**HTML, CSS**
 
-## GitHub Statistics
+A personal profile card webpage created to practise HTML structure, CSS styling, and layout.
 
-![GitHub Stats](https://github-readme-stats.vercel.app/api?username=prathmesh-pm7&show_icons=true&theme=github_dark&hide_border=true&rank_icon=github)
+## Certifications
 
-![Top Languages](https://github-readme-stats.vercel.app/api/top-langs/?username=prathmesh-pm7&layout=compact&theme=github_dark&hide_border=true)
+- Cloud Computing — Techfest, IIT Bombay
+- Python Programming — Tutedude
 
-## Contact
+## Areas of Interest
+
+Software Engineering, Full-Stack Development, Backend Development, Computer Vision, Artificial Intelligence, Machine Learning, and Database Management Systems.
+
+## Connect
 
 - **GitHub:** [prathmesh-pm7](https://github.com/prathmesh-pm7)
-
----
-
-*Committed to continuous learning, practical development, and technical excellence.*
