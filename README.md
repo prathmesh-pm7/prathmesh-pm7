@@ -6,7 +6,7 @@
 
 I build things, break things, debug things, and occasionally make them work on the first try.
 
-[Explore my repositories](https://github.com/prathmesh-pm7?tab=repositories) · [Jump to projects](#projects-on-my-workbench) · [See the GitHub stats](#the-github-corner)
+[Portfolio](https://about-me-two-henna.vercel.app/) · [Projects](#projects-on-my-workbench) · [GitHub stats](#the-github-corner)
 
 </div>
 
@@ -14,68 +14,74 @@ I build things, break things, debug things, and occasionally make them work on t
 
 ## The human behind the code
 
-- Currently surviving **Semester 4** of Diploma in Computer Engineering.
-- Based in **Maharashtra, India**.
-- Usually found experimenting with code, exploring new tools, or wondering why something worked five minutes ago.
-- Interested in **web development, backend systems, cloud technologies, and computer vision**.
-- Big fan of learning by building. Tutorials are great; making the thing actually work is better.
+I'm in **Semester 4 of my Diploma in Computer Engineering**, based in Maharashtra, India. I learn by building real projects, pushing them to GitHub, testing what breaks, and making the next version better.
 
-## Pick a rabbit hole
-
-Want the short version? Open a section below.
-
-<details>
-<summary><strong>What I work with</strong> — languages, frameworks, tools</summary>
-
-| Area | Tools and technologies |
-|---|---|
-| Languages | C, C++, Java, Python, JavaScript, SQL |
-| Web | HTML, CSS, React, Vite, Node.js, Express.js, Django |
-| Libraries | NumPy, OpenCV |
-| Databases | SQLite |
-| Tools & platforms | Git, GitHub, VS Code, PowerShell, Microsoft Azure, Azure Functions |
-
-</details>
-
-<details>
-<summary><strong>What I'm learning right now</strong> — current experiments</summary>
-
-- Making frontend and backend features communicate properly
-- REST APIs, JSON, and database integration
-- Authentication and secure password handling
-- Image processing with OpenCV and numerical computing with NumPy
-- Cloud and serverless concepts with Azure
-
-</details>
+I'm especially interested in full-stack web development, backend systems, automation and computer vision. Right now, I'm going deeper into APIs, databases, authentication and reliable application design.
 
 ## Projects on my workbench
 
+Four projects are live on Vercel. No installation required for the demos.
+
+| Project | What it does | Explore |
+|---|---|---|
+| **Task Manager** | Personal productivity workspace with authentication, a drag-and-drop Kanban board, Today and Upcoming views, and optimistic updates | [Live demo](https://task-manager-web-psi.vercel.app/) · [Source](https://github.com/prathmesh-pm7/task-manager) |
+| **About Me** | My developer portfolio, with project screenshots, technical skills, education and certificates | [Live demo](https://about-me-two-henna.vercel.app/) · [Source](https://github.com/prathmesh-pm7/About-me) |
+| **Rock Paper Scissors** | Browser game with match modes, keyboard controls, saved statistics and light/dark themes | [Play game](https://rock-paper-scissor-game-self-delta.vercel.app/) · [Source](https://github.com/prathmesh-pm7/rock-paper-scissor-game) |
+| **Profile Card** | Digital visiting card with a portfolio QR code, contact download and social links | [Live demo](https://profile-card-hazel-omega.vercel.app/) · [Source](https://github.com/prathmesh-pm7/profile-card) |
+
 <details open>
-<summary><strong>Task Manager</strong> — full-stack project in progress</summary>
+<summary><strong>Under the hood: Task Manager</strong></summary>
 
-Built with **React, Vite, Node.js, Express, and SQLite**. It includes a dashboard for organizing tasks, and I'm still improving the experience and adding features.
+My main full-stack project, built with React, Vite, Node.js, Express, Prisma and libSQL.
 
-[Explore my repositories](https://github.com/prathmesh-pm7?tab=repositories)
+- User registration and secure cookie-based sessions
+- Projects, Inbox, task priorities and due dates
+- Kanban, Today and Upcoming views
+- Optimistic updates with rollback when a request fails
+- Automated API and browser tests, with GitHub Actions checks before deployment
+
+[Explore the code and setup guide](https://github.com/prathmesh-pm7/task-manager) · [See the workspace](https://task-manager-web-psi.vercel.app/)
 
 </details>
 
 <details>
-<summary><strong>Rock Paper Scissors</strong> — a small browser game</summary>
+<summary><strong>More experiments</strong></summary>
 
-Built with **HTML, CSS, and JavaScript**. Simple rules, surprisingly satisfying logic.
+- [School](https://github.com/prathmesh-pm7/School) — C++ console projects for practicing object-oriented programming and record management.
+- Desktop automation and Python computer vision are ongoing learning areas.
+
+</details>
+
+## Pick a rabbit hole
+
+<details>
+<summary><strong>What I work with</strong></summary>
+
+| Area | Tools and technologies |
+|---|---|
+| Languages | Python, JavaScript, C, C++, Java, SQL |
+| Frontend | HTML, CSS, React, Vite |
+| Backend | Node.js, Express.js, Django |
+| Databases | SQLite, libSQL, Prisma |
+| Libraries | NumPy, OpenCV |
+| Tools & platforms | Git, GitHub, VS Code, PowerShell, Vercel, Microsoft Azure |
 
 </details>
 
 <details>
-<summary><strong>Profile Card</strong> — frontend practice</summary>
+<summary><strong>What I'm learning right now</strong></summary>
 
-A small **HTML and CSS** project for practising layouts, styling, and the art of making a page look good.
+- Designing clean, reliable REST APIs and full-stack workflows
+- Testing and improving application usability
+- Responsive UI and optimistic state management
+- Python automation and computer vision
+- Cloud and serverless concepts through hands-on experiments
 
 </details>
 
 ## The GitHub corner
 
-This dashboard is generated automatically with **GitHub Actions**. It refreshes every six hours and can also be run manually. Language counts are based on each repository's primary language, so treat them as a fun snapshot rather than exact code statistics.
+This dashboard is generated automatically with **GitHub Actions** and scheduled to refresh every six hours. Language counts are based on each repository's primary language, so treat them as a fun snapshot rather than exact code statistics.
 
 <div align="center">
 
@@ -90,8 +96,9 @@ This dashboard is generated automatically with **GitHub Actions**. It refreshes 
 
 ## Where to find me
 
-- [GitHub profile](https://github.com/prathmesh-pm7)
-- [Browse my repositories](https://github.com/prathmesh-pm7?tab=repositories)
+- [Personal portfolio](https://about-me-two-henna.vercel.app/)
+- [Digital profile card](https://profile-card-hazel-omega.vercel.app/)
+- [Browse all repositories](https://github.com/prathmesh-pm7?tab=repositories)
 - [See dashboard automation](https://github.com/prathmesh-pm7/prathmesh-pm7/actions/workflows/update-profile.yml)
 
 ---
