@@ -1,54 +1,58 @@
-<svg xmlns="http://www.w3.org/2000/svg" width="1000" height="570" viewBox="0 0 1000 570">
+<svg xmlns="http://www.w3.org/2000/svg" width="1000" height="570" viewBox="0 0 1000 570" role="img">
+<title>GitHub profile dashboard with repository statistics and language breakdown</title>
 <rect width="1000" height="570" rx="22" fill="#0d1117"/>
 <rect x="1" y="1" width="998" height="568" rx="21" fill="none" stroke="#30363d"/>
-<text x="34" y="48" fill="#f0f6fc" font-family="Segoe UI, Arial, sans-serif" font-size="25" font-weight="700">prathmesh-pm7 / GitHub dashboard</text>
-<text x="34" y="76" fill="#8b949e" font-family="Segoe UI, Arial, sans-serif" font-size="14" font-weight="400">A live snapshot, refreshed by GitHub Actions</text>
+<text x="34" y="48" fill="#f0f6fc" font-family="Segoe UI, Arial, sans-serif" font-size="25" font-weight="700" text-anchor="start">prathmesh-pm7 / GitHub dashboard</text>
+<text x="34" y="76" fill="#8b949e" font-family="Segoe UI, Arial, sans-serif" font-size="14" font-weight="400" text-anchor="start">A live snapshot, refreshed by GitHub Actions</text>
 <rect x="34" y="102" width="218" height="92" rx="13" fill="#161b22" stroke="#30363d"/>
-<text x="50" y="132" fill="#8b949e" font-family="Segoe UI, Arial, sans-serif" font-size="11" font-weight="600">PUBLIC REPOS</text>
-<text x="50" y="171" fill="#58a6ff" font-family="Segoe UI, Arial, sans-serif" font-size="29" font-weight="700">8</text>
+<text x="50" y="132" fill="#8b949e" font-family="Segoe UI, Arial, sans-serif" font-size="11" font-weight="600" text-anchor="start">PUBLIC REPOS</text>
+<text x="50" y="171" fill="#58a6ff" font-family="Segoe UI, Arial, sans-serif" font-size="29" font-weight="700" text-anchor="start">8</text>
 <rect x="272" y="102" width="218" height="92" rx="13" fill="#161b22" stroke="#30363d"/>
-<text x="288" y="132" fill="#8b949e" font-family="Segoe UI, Arial, sans-serif" font-size="11" font-weight="600">FOLLOWERS</text>
-<text x="288" y="171" fill="#58a6ff" font-family="Segoe UI, Arial, sans-serif" font-size="29" font-weight="700">2</text>
+<text x="288" y="132" fill="#8b949e" font-family="Segoe UI, Arial, sans-serif" font-size="11" font-weight="600" text-anchor="start">FOLLOWERS</text>
+<text x="288" y="171" fill="#58a6ff" font-family="Segoe UI, Arial, sans-serif" font-size="29" font-weight="700" text-anchor="start">2</text>
 <rect x="510" y="102" width="218" height="92" rx="13" fill="#161b22" stroke="#30363d"/>
-<text x="526" y="132" fill="#8b949e" font-family="Segoe UI, Arial, sans-serif" font-size="11" font-weight="600">STARS EARNED</text>
-<text x="526" y="171" fill="#58a6ff" font-family="Segoe UI, Arial, sans-serif" font-size="29" font-weight="700">1</text>
+<text x="526" y="132" fill="#8b949e" font-family="Segoe UI, Arial, sans-serif" font-size="11" font-weight="600" text-anchor="start">STARS EARNED</text>
+<text x="526" y="171" fill="#58a6ff" font-family="Segoe UI, Arial, sans-serif" font-size="29" font-weight="700" text-anchor="start">1</text>
 <rect x="748" y="102" width="218" height="92" rx="13" fill="#161b22" stroke="#30363d"/>
-<text x="764" y="132" fill="#8b949e" font-family="Segoe UI, Arial, sans-serif" font-size="11" font-weight="600">FORKS</text>
-<text x="764" y="171" fill="#58a6ff" font-family="Segoe UI, Arial, sans-serif" font-size="29" font-weight="700">0</text>
-<text x="34" y="238" fill="#f0f6fc" font-family="Segoe UI, Arial, sans-serif" font-size="15" font-weight="700">LANGUAGE MIX</text>
-<text x="535" y="238" fill="#f0f6fc" font-family="Segoe UI, Arial, sans-serif" font-size="15" font-weight="700">RECENT PUBLIC ACTIVITY</text>
-<text x="34" y="274" fill="#c9d1d9" font-family="Segoe UI, Arial, sans-serif" font-size="13" font-weight="600">HTML</text>
-<rect x="165" y="261" width="300" height="10" rx="5" fill="#21262d"/>
-<rect x="165" y="261" width="300" height="10" rx="5" fill="#3fb950"/>
-<text x="480" y="274" fill="#8b949e" font-family="Segoe UI, Arial, sans-serif" font-size="12" font-weight="400">2</text>
-<text x="34" y="321" fill="#c9d1d9" font-family="Segoe UI, Arial, sans-serif" font-size="13" font-weight="600">JavaScript</text>
-<rect x="165" y="308" width="300" height="10" rx="5" fill="#21262d"/>
-<rect x="165" y="308" width="300" height="10" rx="5" fill="#3fb950"/>
-<text x="480" y="321" fill="#8b949e" font-family="Segoe UI, Arial, sans-serif" font-size="12" font-weight="400">2</text>
-<text x="34" y="368" fill="#c9d1d9" font-family="Segoe UI, Arial, sans-serif" font-size="13" font-weight="600">Python</text>
-<rect x="165" y="355" width="300" height="10" rx="5" fill="#21262d"/>
-<rect x="165" y="355" width="150" height="10" rx="5" fill="#3fb950"/>
-<text x="480" y="368" fill="#8b949e" font-family="Segoe UI, Arial, sans-serif" font-size="12" font-weight="400">1</text>
-<text x="34" y="415" fill="#c9d1d9" font-family="Segoe UI, Arial, sans-serif" font-size="13" font-weight="600">C++</text>
-<rect x="165" y="402" width="300" height="10" rx="5" fill="#21262d"/>
-<rect x="165" y="402" width="150" height="10" rx="5" fill="#3fb950"/>
-<text x="480" y="415" fill="#8b949e" font-family="Segoe UI, Arial, sans-serif" font-size="12" font-weight="400">1</text>
+<text x="764" y="132" fill="#8b949e" font-family="Segoe UI, Arial, sans-serif" font-size="11" font-weight="600" text-anchor="start">FORKS</text>
+<text x="764" y="171" fill="#58a6ff" font-family="Segoe UI, Arial, sans-serif" font-size="29" font-weight="700" text-anchor="start">0</text>
+<text x="34" y="238" fill="#f0f6fc" font-family="Segoe UI, Arial, sans-serif" font-size="15" font-weight="700" text-anchor="start">LANGUAGE MIX</text>
+<text x="535" y="238" fill="#f0f6fc" font-family="Segoe UI, Arial, sans-serif" font-size="15" font-weight="700" text-anchor="start">RECENT PUBLIC ACTIVITY</text>
+<circle cx="122" cy="356" r="72" fill="none" stroke="#21262d" stroke-width="30"/>
+<circle cx="122" cy="356" r="72" fill="none" stroke="#58a6ff" stroke-width="30" stroke-dasharray="150.796 301.593" stroke-dashoffset="0.000" transform="rotate(-90 122 356)"/>
+<rect x="224" y="267" width="11" height="11" rx="3" fill="#58a6ff"/>
+<text x="245" y="278" fill="#c9d1d9" font-family="Segoe UI, Arial, sans-serif" font-size="13" font-weight="600" text-anchor="start">HTML</text>
+<text x="489" y="278" fill="#8b949e" font-family="Segoe UI, Arial, sans-serif" font-size="12" font-weight="400" text-anchor="end">2 · 33%</text>
+<circle cx="122" cy="356" r="72" fill="none" stroke="#3fb950" stroke-width="30" stroke-dasharray="150.796 301.593" stroke-dashoffset="-150.796" transform="rotate(-90 122 356)"/>
+<rect x="224" y="298" width="11" height="11" rx="3" fill="#3fb950"/>
+<text x="245" y="309" fill="#c9d1d9" font-family="Segoe UI, Arial, sans-serif" font-size="13" font-weight="600" text-anchor="start">JavaScript</text>
+<text x="489" y="309" fill="#8b949e" font-family="Segoe UI, Arial, sans-serif" font-size="12" font-weight="400" text-anchor="end">2 · 33%</text>
+<circle cx="122" cy="356" r="72" fill="none" stroke="#d29922" stroke-width="30" stroke-dasharray="75.398 376.991" stroke-dashoffset="-301.593" transform="rotate(-90 122 356)"/>
+<rect x="224" y="329" width="11" height="11" rx="3" fill="#d29922"/>
+<text x="245" y="340" fill="#c9d1d9" font-family="Segoe UI, Arial, sans-serif" font-size="13" font-weight="600" text-anchor="start">C++</text>
+<text x="489" y="340" fill="#8b949e" font-family="Segoe UI, Arial, sans-serif" font-size="12" font-weight="400" text-anchor="end">1 · 17%</text>
+<circle cx="122" cy="356" r="72" fill="none" stroke="#bc8cff" stroke-width="30" stroke-dasharray="75.398 376.991" stroke-dashoffset="-376.991" transform="rotate(-90 122 356)"/>
+<rect x="224" y="360" width="11" height="11" rx="3" fill="#bc8cff"/>
+<text x="245" y="371" fill="#c9d1d9" font-family="Segoe UI, Arial, sans-serif" font-size="13" font-weight="600" text-anchor="start">Python</text>
+<text x="489" y="371" fill="#8b949e" font-family="Segoe UI, Arial, sans-serif" font-size="12" font-weight="400" text-anchor="end">1 · 17%</text>
+<text x="122" y="353" fill="#f0f6fc" font-family="Segoe UI, Arial, sans-serif" font-size="29" font-weight="700" text-anchor="middle">6</text>
+<text x="122" y="374" fill="#8b949e" font-family="Segoe UI, Arial, sans-serif" font-size="11" font-weight="400" text-anchor="middle">language repos</text>
 <circle cx="544" cy="269" r="4" fill="#3fb950"/>
-<text x="558" y="274" fill="#c9d1d9" font-family="Segoe UI, Arial, sans-serif" font-size="13" font-weight="400">Merged PR: a pull request</text>
-<text x="940" y="274" fill="#8b949e" font-family="Segoe UI, Arial, sans-serif" font-size="10" font-weight="400">2026-12-26</text>
+<text x="558" y="274" fill="#c9d1d9" font-family="Segoe UI, Arial, sans-serif" font-size="13" font-weight="400" text-anchor="start">Merged PR: a pull request</text>
+<text x="966" y="274" fill="#8b949e" font-family="Segoe UI, Arial, sans-serif" font-size="10" font-weight="400" text-anchor="end">2026-12-26</text>
 <circle cx="544" cy="316" r="4" fill="#3fb950"/>
-<text x="558" y="321" fill="#c9d1d9" font-family="Segoe UI, Arial, sans-serif" font-size="13" font-weight="400">Opened PR: a pull request</text>
-<text x="940" y="321" fill="#8b949e" font-family="Segoe UI, Arial, sans-serif" font-size="10" font-weight="400">2026-12-26</text>
+<text x="558" y="321" fill="#c9d1d9" font-family="Segoe UI, Arial, sans-serif" font-size="13" font-weight="400" text-anchor="start">Opened PR: a pull request</text>
+<text x="966" y="321" fill="#8b949e" font-family="Segoe UI, Arial, sans-serif" font-size="10" font-weight="400" text-anchor="end">2026-12-26</text>
 <circle cx="544" cy="363" r="4" fill="#3fb950"/>
-<text x="558" y="368" fill="#c9d1d9" font-family="Segoe UI, Arial, sans-serif" font-size="13" font-weight="400">Merged PR: a pull request</text>
-<text x="940" y="368" fill="#8b949e" font-family="Segoe UI, Arial, sans-serif" font-size="10" font-weight="400">2026-12-26</text>
+<text x="558" y="368" fill="#c9d1d9" font-family="Segoe UI, Arial, sans-serif" font-size="13" font-weight="400" text-anchor="start">Opened PR: a pull request</text>
+<text x="966" y="368" fill="#8b949e" font-family="Segoe UI, Arial, sans-serif" font-size="10" font-weight="400" text-anchor="end">2026-12-26</text>
 <circle cx="544" cy="410" r="4" fill="#3fb950"/>
-<text x="558" y="415" fill="#c9d1d9" font-family="Segoe UI, Arial, sans-serif" font-size="13" font-weight="400">Opened PR: a pull request</text>
-<text x="940" y="415" fill="#8b949e" font-family="Segoe UI, Arial, sans-serif" font-size="10" font-weight="400">2026-12-26</text>
+<text x="558" y="415" fill="#c9d1d9" font-family="Segoe UI, Arial, sans-serif" font-size="13" font-weight="400" text-anchor="start">Pushed to About-me</text>
+<text x="966" y="415" fill="#8b949e" font-family="Segoe UI, Arial, sans-serif" font-size="10" font-weight="400" text-anchor="end">2026-12-26</text>
 <circle cx="544" cy="457" r="4" fill="#3fb950"/>
-<text x="558" y="462" fill="#c9d1d9" font-family="Segoe UI, Arial, sans-serif" font-size="13" font-weight="400">Merged PR: a pull request</text>
-<text x="940" y="462" fill="#8b949e" font-family="Segoe UI, Arial, sans-serif" font-size="10" font-weight="400">2026-12-26</text>
+<text x="558" y="462" fill="#c9d1d9" font-family="Segoe UI, Arial, sans-serif" font-size="13" font-weight="400" text-anchor="start">Merged PR: a pull request</text>
+<text x="966" y="462" fill="#8b949e" font-family="Segoe UI, Arial, sans-serif" font-size="10" font-weight="400" text-anchor="end">2026-12-26</text>
 <path d="M34 518 H966" stroke="#30363d"/>
-<text x="34" y="546" fill="#8b949e" font-family="Segoe UI, Arial, sans-serif" font-size="11" font-weight="400">Updated 2026-12-26 05:48 UTC</text>
-<text x="966" y="546" fill="#58a6ff" font-family="Segoe UI, Arial, sans-serif" font-size="11" font-weight="400">github.com/prathmesh-pm7</text>
+<text x="34" y="546" fill="#8b949e" font-family="Segoe UI, Arial, sans-serif" font-size="11" font-weight="400" text-anchor="start">Updated 2026-12-26 06:24 UTC</text>
+<text x="966" y="546" fill="#58a6ff" font-family="Segoe UI, Arial, sans-serif" font-size="11" font-weight="400" text-anchor="end">github.com/prathmesh-pm7</text>
 </svg>
