@@ -28,7 +28,7 @@ Five projects are live on Vercel, and my Desktop Assistant runs locally on Windo
 | **About Me** | My developer portfolio, with project screenshots, technical skills, education and certificates | [Live demo](https://about-me-two-henna.vercel.app/) · [Source](https://github.com/prathmesh-pm7/About-me) |
 | **Rock Paper Scissors** | Browser game with match modes, keyboard controls, saved statistics and light/dark themes | [Play game](https://rock-paper-scissor-game-self-delta.vercel.app/) · [Source](https://github.com/prathmesh-pm7/rock-paper-scissor-game) |
 | **Profile Card** | Digital visiting card with a portfolio QR code, contact download and social links | [Live demo](https://profile-card-hazel-omega.vercel.app/) · [Source](https://github.com/prathmesh-pm7/profile-card) |
-| **School Manager** | Student and library records, native C++ file persistence and a separate browser demo with sample data | [Live demo](https://school-manager-two-kohl.vercel.app/) · [Source](https://github.com/prathmesh-pm7/School) |
+| **School Manager** | School overview, searchable student directory, student-linked loans, overdue tracking and a separate native C++ console project | [Live demo](https://school-manager-two-kohl.vercel.app/) · [Source](https://github.com/prathmesh-pm7/School) |
 | **Desktop Assistant** | Local Windows floating assistant with offline commands, optional Groq AI and approval-based actions | [Setup guide](https://github.com/prathmesh-pm7/desktop-automation#run-on-windows) · [Source](https://github.com/prathmesh-pm7/desktop-automation) |
 
 <details open>
