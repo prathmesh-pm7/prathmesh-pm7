@@ -83,7 +83,7 @@ My main full-stack project, built with React, Vite, Node.js, Express, Prisma and
 
 ## The GitHub corner
 
-This dashboard is generated automatically with **GitHub Actions** and scheduled to refresh every six hours. The local language donut uses each repository's primary language, so treat them as a fun snapshot rather than exact code statistics.
+This dashboard is generated automatically with **GitHub Actions** and scheduled to refresh every six hours. The local language donut uses each repository's primary language, so treat it as a fun snapshot rather than exact code statistics.
 
 <div align="center">
 
