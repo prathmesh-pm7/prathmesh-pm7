@@ -20,7 +20,7 @@ I'm especially interested in full-stack web development, backend systems, automa
 
 ## Projects on my workbench
 
-Four projects are live on Vercel. No installation required for the demos.
+Five projects are live on Vercel, and my Desktop Assistant runs locally on Windows. No installation is required for the web demos.
 
 | Project | What it does | Explore |
 |---|---|---|
@@ -28,6 +28,8 @@ Four projects are live on Vercel. No installation required for the demos.
 | **About Me** | My developer portfolio, with project screenshots, technical skills, education and certificates | [Live demo](https://about-me-two-henna.vercel.app/) · [Source](https://github.com/prathmesh-pm7/About-me) |
 | **Rock Paper Scissors** | Browser game with match modes, keyboard controls, saved statistics and light/dark themes | [Play game](https://rock-paper-scissor-game-self-delta.vercel.app/) · [Source](https://github.com/prathmesh-pm7/rock-paper-scissor-game) |
 | **Profile Card** | Digital visiting card with a portfolio QR code, contact download and social links | [Live demo](https://profile-card-hazel-omega.vercel.app/) · [Source](https://github.com/prathmesh-pm7/profile-card) |
+| **School Manager** | Student and library records, native C++ file persistence and a separate browser demo with sample data | [Live demo](https://school-manager-two-kohl.vercel.app/) · [Source](https://github.com/prathmesh-pm7/School) |
+| **Desktop Assistant** | Local Windows floating assistant with offline commands, optional Groq AI and approval-based actions | [Setup guide](https://github.com/prathmesh-pm7/desktop-automation#run-on-windows) · [Source](https://github.com/prathmesh-pm7/desktop-automation) |
 
 <details open>
 <summary><strong>Under the hood: Task Manager</strong></summary>
@@ -47,8 +49,8 @@ My main full-stack project, built with React, Vite, Node.js, Express, Prisma and
 <details>
 <summary><strong>More experiments</strong></summary>
 
-- [School](https://github.com/prathmesh-pm7/School) — C++ console projects for practicing object-oriented programming and record management.
-- Desktop automation and Python computer vision are ongoing learning areas.
+- Python computer vision, lightweight desktop tooling and API integration are ongoing learning areas.
+- School Manager includes native C++ console programs separately from its web demo; Desktop Assistant uses Tkinter and runs on Windows.
 
 </details>
 
@@ -63,7 +65,7 @@ My main full-stack project, built with React, Vite, Node.js, Express, Prisma and
 | Frontend | HTML, CSS, React, Vite |
 | Backend | Node.js, Express.js, Django |
 | Databases | SQLite, libSQL, Prisma |
-| Libraries | NumPy, OpenCV |
+| Libraries | NumPy, OpenCV, Tkinter |
 | Tools & platforms | Git, GitHub, VS Code, PowerShell, Vercel, Microsoft Azure |
 
 </details>
@@ -81,7 +83,7 @@ My main full-stack project, built with React, Vite, Node.js, Express, Prisma and
 
 ## The GitHub corner
 
-This dashboard is generated automatically with **GitHub Actions** and scheduled to refresh every six hours. Language counts are based on each repository's primary language, so treat them as a fun snapshot rather than exact code statistics.
+This dashboard is generated automatically with **GitHub Actions** and scheduled to refresh every six hours. The local language donut uses each repository's primary language, so treat them as a fun snapshot rather than exact code statistics.
 
 <div align="center">
 
