@@ -8,7 +8,7 @@
 
 </div>
 
-I build tools for things I do every day, like planning coursework and opening projects on Windows. My favourite part is figuring out what happens when something goes wrong. If I drag a task across a board and the server says no, where should the card go?
+I build tools for everyday problems, from planning coursework and automating Windows to managing stock for small businesses. My favourite part is figuring out what happens when something goes wrong. If I drag a task across a board and the server says no, where should the card go?
 
 ## Projects on my workbench
 
@@ -19,6 +19,12 @@ I build tools for things I do every day, like planning coursework and opening pr
 The card goes back. The React board updates immediately, then rolls back if Express rejects the change. A failed save also leaves the draft available for another try.
 
 [Explore the API](https://github.com/prathmesh-pm7/task-manager/tree/main/task-manager/server) · [See the browser tests](https://github.com/prathmesh-pm7/task-manager/tree/main/task-manager/tests)
+
+### Shelf · [Try the app](https://shelfbyprathmesh.vercel.app/)
+
+A mobile-first inventory workspace for small businesses. Shelf adapts its product fields to different kinds of shops, with a photo catalogue, shared cloud inventory, member invitations and stock exports. Separate business workspaces keep teams and inventory organised, while the site admin dashboard is protected.
+
+Built with React, Vite and Supabase. The source repository is private while the product is in development.
 
 | Project | What I explored | Try it |
 | --- | --- | --- |
@@ -45,7 +51,7 @@ In my game, a win, a tie and another win give you a streak of two. Lose the next
 | Languages | Python, JavaScript, C, C++, Java, SQL |
 | Frontend | HTML, CSS, React, Vite |
 | Backend | Node.js, Express.js, Django |
-| Databases | SQLite, libSQL, Prisma |
+| Databases | SQLite, libSQL, Prisma, Supabase (PostgreSQL) |
 | Libraries | NumPy, OpenCV, Tkinter |
 | Tools & platforms | Git, GitHub, VS Code, PowerShell, Vercel, Microsoft Azure |
 
@@ -55,6 +61,7 @@ In my game, a win, a tie and another win give you a streak of two. Lose the next
 <summary><strong>What I'm learning right now</strong></summary>
 
 - Designing clean, reliable REST APIs and full-stack workflows
+- Building secure multi-business applications with Supabase Auth and row-level access policies
 - Testing and improving application usability
 - Responsive UI and optimistic state management
 - Python automation and computer vision
