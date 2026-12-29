@@ -4,7 +4,7 @@
 
 **Computer Engineering diploma student · Mumbai, India**
 
-[Portfolio](https://about-me-two-henna.vercel.app/) · [Contact card](https://profile-card-hazel-omega.vercel.app/) · [Projects](#projects-on-my-workbench) · [GitHub dashboard](#the-github-corner)
+[Prathmesh.dev](https://about-me-two-henna.vercel.app/) · [Prathmesh.id](https://profile-card-hazel-omega.vercel.app/) · [Projects](#projects-on-my-workbench) · [GitHub dashboard](#the-github-corner)
 
 </div>
 
@@ -12,13 +12,13 @@ I build tools for everyday problems, from planning coursework and automating Win
 
 ## Projects on my workbench
 
-### [Task Manager](https://github.com/prathmesh-pm7/task-manager) · [Try the app](https://task-manager-web-psi.vercel.app/)
+### [Plan](https://github.com/prathmesh-pm7/plan) · [Try the app](https://task-manager-web-psi.vercel.app/)
 
-[![Task Manager workspace](https://raw.githubusercontent.com/prathmesh-pm7/About-me/main/about-me/images/task-manager-preview.jpg)](https://task-manager-web-psi.vercel.app/)
+[![Plan workspace](https://raw.githubusercontent.com/prathmesh-pm7/prathmesh.dev/main/about-me/images/task-manager-preview.jpg)](https://task-manager-web-psi.vercel.app/)
 
 The card goes back. The React board updates immediately, then rolls back if Express rejects the change. A failed save also leaves the draft available for another try.
 
-[Explore the API](https://github.com/prathmesh-pm7/task-manager/tree/main/task-manager/server) · [See the browser tests](https://github.com/prathmesh-pm7/task-manager/tree/main/task-manager/tests)
+[Explore the API](https://github.com/prathmesh-pm7/plan/tree/main/task-manager/server) · [See the browser tests](https://github.com/prathmesh-pm7/plan/tree/main/task-manager/tests)
 
 ### Shelf · [Try the app](https://shelfbyprathmesh.vercel.app/)
 
@@ -28,18 +28,19 @@ Built with React, Vite and Supabase. The source repository is private while the 
 
 | Project | What I explored | Try it |
 | --- | --- | --- |
-| [Desktop Assistant](https://github.com/prathmesh-pm7/desktop-automation) | How a floating Python launcher can preview actions and wait for approval | [Windows setup](https://github.com/prathmesh-pm7/desktop-automation#run-on-windows) |
-| [School Manager](https://github.com/prathmesh-pm7/School) | How two C++ console programs translate into a web app with library loans and due dates | [Issue a book](https://school-manager-two-kohl.vercel.app/) |
-| [Rock Paper Scissors](https://github.com/prathmesh-pm7/rock-paper-scissor-game) | How to test scoring and streaks separately from the interface | [Play a match](https://rock-paper-scissor-game-self-delta.vercel.app/) |
-| [Profile Card](https://github.com/prathmesh-pm7/profile-card) | Sharing a portfolio and a contact file from one small page | [Open card](https://profile-card-hazel-omega.vercel.app/) |
-| [About Me](https://github.com/prathmesh-pm7/About-me) | Turning the same HTML into a portfolio and a printable résumé | [View portfolio](https://about-me-two-henna.vercel.app/) |
+| Campus | A college bot that answers questions about classes, assignments and notices | Private source |
+| [Iris](https://github.com/prathmesh-pm7/iris) | How a floating Python launcher can preview actions and wait for approval | [Windows setup](https://github.com/prathmesh-pm7/iris#run-on-windows) |
+| [School](https://github.com/prathmesh-pm7/school) | How two C++ console programs translate into a web app with library loans and due dates | [Issue a book](https://school-manager-two-kohl.vercel.app/) |
+| [RPS](https://github.com/prathmesh-pm7/rps) | How to test rock, paper, scissors scoring and streaks separately from the interface | [Play a match](https://rock-paper-scissor-game-self-delta.vercel.app/) |
+| [Prathmesh.id](https://github.com/prathmesh-pm7/prathmesh.id) | Sharing a portfolio and a contact file from one small page | [Open card](https://profile-card-hazel-omega.vercel.app/) |
+| [Prathmesh.dev](https://github.com/prathmesh-pm7/prathmesh.dev) | Turning the same HTML into a portfolio and a printable résumé | [View portfolio](https://about-me-two-henna.vercel.app/) |
 
 <details>
 <summary><strong>Quick quiz — does a tie break a winning streak?</strong></summary>
 
 In my game, a win, a tie and another win give you a streak of two. Lose the next round and your streak drops to zero, but your best stays at two. Your win rate is 50% because all four rounds count.
 
-[See the test for this exact sequence](https://github.com/prathmesh-pm7/rock-paper-scissor-game/blob/main/tests/engine.test.mjs)
+[See the test for this exact sequence](https://github.com/prathmesh-pm7/rps/blob/main/tests/engine.test.mjs)
 
 </details>
 
