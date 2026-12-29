@@ -4,7 +4,7 @@
 
 **Computer Engineering diploma student · Mumbai, India**
 
-[Prathmesh.dev](https://about-me-two-henna.vercel.app/) · [Prathmesh.id](https://profile-card-hazel-omega.vercel.app/) · [Projects](#projects-on-my-workbench) · [GitHub dashboard](#the-github-corner)
+[Prathmesh.dev](https://prathmesh-pm7.vercel.app/) · [Prathmesh.id](https://prathmesh-id.vercel.app/) · [Projects](#projects-on-my-workbench) · [GitHub dashboard](#the-github-corner)
 
 </div>
 
@@ -12,9 +12,9 @@ I build tools for everyday problems, from planning coursework and automating Win
 
 ## Projects on my workbench
 
-### [Plan](https://github.com/prathmesh-pm7/plan) · [Try the app](https://task-manager-web-psi.vercel.app/)
+### [Plan](https://github.com/prathmesh-pm7/plan) · [Try the app](https://planbyprathmesh.vercel.app/)
 
-[![Plan workspace](https://raw.githubusercontent.com/prathmesh-pm7/prathmesh.dev/main/about-me/images/task-manager-preview.jpg)](https://task-manager-web-psi.vercel.app/)
+[![Plan workspace](https://raw.githubusercontent.com/prathmesh-pm7/prathmesh.dev/main/about-me/images/task-manager-preview.jpg)](https://planbyprathmesh.vercel.app/)
 
 The card goes back. The React board updates immediately, then rolls back if Express rejects the change. A failed save also leaves the draft available for another try.
 
@@ -28,12 +28,12 @@ Built with React, Vite and Supabase. The source repository is private while the 
 
 | Project | What I explored | Try it |
 | --- | --- | --- |
-| Campus | A college bot that answers questions about classes, assignments and notices | Private source |
-| [Iris](https://github.com/prathmesh-pm7/iris) | How a floating Python launcher can preview actions and wait for approval | [Windows setup](https://github.com/prathmesh-pm7/iris#run-on-windows) |
-| [School](https://github.com/prathmesh-pm7/school) | How two C++ console programs translate into a web app with library loans and due dates | [Issue a book](https://school-manager-two-kohl.vercel.app/) |
-| [RPS](https://github.com/prathmesh-pm7/rps) | How to test rock, paper, scissors scoring and streaks separately from the interface | [Play a match](https://rock-paper-scissor-game-self-delta.vercel.app/) |
-| [Prathmesh.id](https://github.com/prathmesh-pm7/prathmesh.id) | Sharing a portfolio and a contact file from one small page | [Open card](https://profile-card-hazel-omega.vercel.app/) |
-| [Prathmesh.dev](https://github.com/prathmesh-pm7/prathmesh.dev) | Turning the same HTML into a portfolio and a printable résumé | [View portfolio](https://about-me-two-henna.vercel.app/) |
+| Campus | Ask about your next class, deadlines and college notices | [Ask Campus](https://campusbyprathmesh.vercel.app/) |
+| [Iris](https://github.com/prathmesh-pm7/iris) | How a floating Python launcher can preview actions and wait for approval | [Windows setup](https://irisbyprathmesh.vercel.app/) |
+| [School](https://github.com/prathmesh-pm7/school) | How two C++ console programs translate into a web app with library loans and due dates | [Issue a book](https://schoolbyprathmesh.vercel.app/) |
+| [RPS](https://github.com/prathmesh-pm7/rps) | How to test rock, paper, scissors scoring and streaks separately from the interface | [Play a match](https://rpsbyprathmesh.vercel.app/) |
+| [Prathmesh.id](https://github.com/prathmesh-pm7/prathmesh.id) | Sharing a portfolio and a contact file from one small page | [Open card](https://prathmesh-id.vercel.app/) |
+| [Prathmesh.dev](https://github.com/prathmesh-pm7/prathmesh.dev) | Turning the same HTML into a portfolio and a printable résumé | [View portfolio](https://prathmesh-pm7.vercel.app/) |
 
 <details>
 <summary><strong>Quick quiz — does a tie break a winning streak?</strong></summary>
@@ -76,4 +76,4 @@ In my game, a win, a tie and another win give you a streak of two. Lose the next
 
 The chart counts each repository once by its primary language. [GitHub Actions](.github/workflows/update-profile.yml) schedules a refresh every six hours.
 
-[Browse all repositories](https://github.com/prathmesh-pm7?tab=repositories) · [Get in touch](https://about-me-two-henna.vercel.app/#contact)
+[Browse all repositories](https://github.com/prathmesh-pm7?tab=repositories) · [Get in touch](https://prathmesh-pm7.vercel.app/#contact)
